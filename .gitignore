@@ -1,0 +1,18 @@
+# dépendances
+node_modules/
+
+# build/output
+dist/
+build/
+
+# environnements locaux
+.env
+*.local
+
+# logs et temporaires
+npm-debug.log*
+*.log
+*.tmp
+
+# IDE
+.vscode/
